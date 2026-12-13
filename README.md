@@ -15,6 +15,7 @@
 - 🎓 **Veri Bilimi ve Analitiği** öğrencisiyim; **42 Network** ekosisteminde C ile düşük seviyeli yazılım ve algoritmalar üzerine çalışıyorum.
 - 🤖 Son dönemde odağım **yapay zekâyı gerçek ürünlere bağlamak**: LLM entegrasyonu (Claude, Gemini), makine öğrenmesi modelleri ve bunları kullanan uçtan uca web uygulamaları.
 - 🛠️ Fikirden canlı sürüme kadar tek başıma ürün çıkarabiliyorum: veritabanı şeması, backend, arayüz, test ve dağıtım.
+- 🌐 **Portfolyo:** [aykuutt.github.io/me](https://aykuutt.github.io/me/)
 - ⚡ **Motto:** *"Temiz kod, optimize algoritma, anlamlı veri."*
 
 ---
@@ -22,7 +23,8 @@
 ### 🏆 Başarılar
 - 🥇 **Pamukkale Hackathon 2026 — En İyi Yapay Zekâ Entegrasyonu Ödülü** (GDG on Campus Pamukkale) · [BugPing](https://github.com/Aykuutt/bugping)  
   Ekip: Sude Çukurtaş · Dilara Başer · Nuri Enes Seyhan · Aykut Çakıcı
-- ⚽ **FC Bayern Fan AI-DEATION — Son 4 takım** · Ön elemeyi geçip Ticketing kategorisinde ilk 4'e girdik · [SeatPulse AI](https://github.com/Aykuutt/fcb-seatpulse-ai)
+- ⚽ **FC Bayern Fan AI-DEATION — Son 4 takım** · Ön elemeyi geçip Ticketing kategorisinde ilk 4'e girdik · SeatPulse AI
+- 🌱 **KÖK & KOD Hackathon** (Vakıf Katılım × 42 Türkiye) · Takım TRİA ile [Kök Avı](https://github.com/Aykuutt/KOKAVI)
 - 🧩 **42 Network** — Piscine sonrası ortak çekirdek: `libft`, `ft_printf`, `get_next_line`, `push_swap`, Exam Rank 02
 
 ---
@@ -32,9 +34,10 @@
 | Proje | Ne yapıyor | Teknolojiler |
 |---|---|---|
 | 🐞 [**BugPing**](https://github.com/Aykuutt/bugping) | Kod bozulunca ekibe tek mesaj: hangi commit bozdu, kim bozdu, nasıl düzelir. Claude ile kök neden analizi ve düzeltme önerisi. **🏆 Pamukkale Hackathon 2026 ödüllü.** | JavaScript · Node · Claude API · Git |
-| 🏟️ [**FCB SeatPulse AI**](https://github.com/Aykuutt/fcb-seatpulse-ai) | Allianz Arena için boş kalacak koltukları önceden tahmin edip yeniden satışa sunan sistem. **FC Bayern AI-DEATION son 4.** | Python · XGBoost · SHAP · Gemini · TypeScript |
+| 🏟️ **FCB SeatPulse AI** *(repo gizli)* | Allianz Arena için boş kalacak koltukları önceden tahmin edip yeniden satışa sunan sistem. **FC Bayern AI-DEATION son 4.** | Python · XGBoost · SHAP · Gemini · TypeScript |
 | 🍽️ [**Mekanly**](https://github.com/Aykuutt/SentiMap) *(eski adıyla SentiMap)* | Kafe ve restoranlar için yorum analizi, duygu skoru, yapay zekâ yanıt asistanı, QR geri bildirim ve aksiyon planı. | React · Flask · Google Places · Gemini · Docker |
-| 📚 [**Kelimanya**](https://github.com/Aykuutt/swipevocab) | Türkçe konuşanlar için oyunlaştırılmış kelime ve konuşma pratiği (4 dil). [Canlı](https://swipevocab.netlify.app) | React · Vite · Supabase · LiveKit · Vitest |
+| 📚 [**Kelimanya**](https://github.com/Aykuutt/swipevocab) | Türkçe konuşanlar için oyunlaştırılmış kelime ve konuşma pratiği (4 dil). [Canlı](https://kelimanya.com.tr/) | React · Vite · Supabase · LiveKit · Vitest |
+| 🌱 [**Kök Avı**](https://github.com/Aykuutt/KOKAVI) | Vakıf eserlerini çocuklara günlük mikro derslerle öğreten PWA. KÖK & KOD Hackathon (Vakıf Katılım × 42 Türkiye) için Takım TRİA olarak geliştirdik. [Canlı](https://kokavi.vercel.app) | TypeScript · React · PWA · Vite |
 | 🚚 [**Group B — LIN**](https://github.com/MAKU-VBA-GBT-II/group-b) | VBA II dersi kapsamında lojistik veri şirketi simülasyonu (Logistics Intelligence Network). Ekipte veri analisti ve kalite (DQ) rolündeyim. | Python · Polars · GeoPandas · H3 · XGBoost/LightGBM |
 
 ---
